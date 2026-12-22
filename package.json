@@ -1,0 +1,20 @@
+{
+  "name": "due-dates-to-calendar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Obsidian plugin: dated tasks to a calendar. Layout of the official sample plugin.",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit --skipLibCheck",
+    "build": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.14.4",
+    "tslib": "^2.8.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "due-dates-to-calendar",
+  "name": "Due Dates to Calendar",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Send the dated tasks in your notes to your calendar. One payment, no subscription.",
+  "author": "Urgesta AS",
+  "isDesktopOnly": true
+}
