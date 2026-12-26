@@ -4,7 +4,7 @@ Sends the dated tasks in your notes to one Google Calendar you choose. One way: 
 
 ## Payment
 
-**Payment is required for full access.** The plugin works for free with up to 20 tasks at a time (the 20 soonest). A one-time licence key, 19 USD, removes the limit. There is no subscription and no renewal. The key is checked on your computer, with no account and no network call.
+**Payment is required for full access.** The plugin works for free with up to 20 tasks at a time (the 20 soonest). A one-time licence key, 19 USD, removes the limit. There is no subscription and no renewal. [Buy a key](https://selfpublishingmadeeasynow.com/due-dates-to-calendar/) or [get help](https://selfpublishingmadeeasynow.com/due-dates-to-calendar-support/). The key is checked on your computer, with no account and no network call.
 
 **An account is required for full access:** a Google account, so the plugin can write to the calendar you pick. No account with us is needed.
 
@@ -54,7 +54,7 @@ Each event holds the task's words, the path of the note it came from, and a priv
 
 ## Licence key
 
-Paste the key into the settings. It starts with `DDC1`. It works on any number of your own computers. The key holds your email and the order number, and is checked with a public key inside the plugin. Lost it? Use the contact address on the plugin's listing.
+Paste the key into the settings. It starts with `DDC1`. It works on any number of your own computers. The key holds your email and the order number, and is checked with a public key inside the plugin. Lost it? Ask through the [support page](https://selfpublishingmadeeasynow.com/due-dates-to-calendar-support/).
 
 ## For developers
 
